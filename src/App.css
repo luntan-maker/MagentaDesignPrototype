@@ -1,0 +1,45 @@
+:root {
+  --60: #2A3843;
+  --30: #4F6172;
+  --10: #FF096C;
+}
+
+.tile {
+  color: var(--30);
+  border-radius: 12px;
+  padding: 2px;
+}
+
+.active-tile{
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.active{
+  background-color: var(--10);
+  width: 10px;
+  height: 20px;
+  content: "";
+  float: right;
+  border-radius: 12px;
+  filter: blur(2px);
+}
+
+.menu{
+  background-color: var(--30);
+  width: 10%;
+  height: 100%;
+  border-radius: 6px;
+}
+
+
+.background{
+  background-color: var(--60);
+  position: fixed;
+  padding: 0;
+  margin: 0;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  font-family: "Kanit Regular";
+}
